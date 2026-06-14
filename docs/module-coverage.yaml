@@ -1,0 +1,243 @@
+metadata:
+  certification: "Google Cloud Professional Data Engineer"
+  exam_guide_version: "4.2"
+  last_verified: "2026-06-14"
+
+policies:
+  billing_account_required: false
+  paid_resources_allowed: false
+  real_work_data_allowed: false
+  every_objective_requires_primary_module: true
+  every_lab_requires_failure_scenarios: true
+  every_lab_requires_architecture_decisions: true
+
+delivery_modes:
+  local_lab:
+    description: "Implementación completamente local con herramientas open source o emuladores."
+
+  sandbox:
+    description: "Uso limitado a servicios que no requieren una cuenta de facturación."
+
+  architecture_case:
+    description: "Resolución escrita de escenarios sin desplegar infraestructura."
+
+  documentation_drill:
+    description: "Análisis guiado de documentación oficial y comparación de servicios."
+
+modules:
+  "01":
+    slug: "secure_reliable_architecture"
+    name: "Secure, reliable, and portable architecture"
+    delivery_modes:
+      - local_lab
+      - architecture_case
+      - documentation_drill
+
+  "02":
+    slug: "migrations_and_cdc"
+    name: "Data migrations, CDC, and portability"
+    delivery_modes:
+      - local_lab
+      - architecture_case
+      - documentation_drill
+
+  "03":
+    slug: "batch_and_streaming_pipelines"
+    name: "Batch and streaming pipelines"
+    delivery_modes:
+      - local_lab
+      - documentation_drill
+
+  "04":
+    slug: "orchestration_and_cicd"
+    name: "Orchestration, automation, and CI/CD"
+    delivery_modes:
+      - local_lab
+      - architecture_case
+
+  "05":
+    slug: "storage_selection"
+    name: "Storage system selection"
+    delivery_modes:
+      - local_lab
+      - architecture_case
+      - documentation_drill
+
+  "06":
+    slug: "warehouse_lake_and_platform"
+    name: "Data warehouse, data lake, and data platform"
+    delivery_modes:
+      - local_lab
+      - sandbox
+      - architecture_case
+
+  "07":
+    slug: "bi_and_data_sharing"
+    name: "Business intelligence and data sharing"
+    delivery_modes:
+      - local_lab
+      - sandbox
+      - architecture_case
+
+  "08":
+    slug: "ai_ml_and_unstructured_data"
+    name: "AI, ML, and unstructured data preparation"
+    delivery_modes:
+      - local_lab
+      - sandbox
+      - architecture_case
+
+  "09":
+    slug: "operations_cost_and_resilience"
+    name: "Operations, cost optimization, and resilience"
+    delivery_modes:
+      - local_lab
+      - architecture_case
+      - documentation_drill
+
+  "10":
+    slug: "architecture_case_simulator"
+    name: "Architecture case simulator"
+    delivery_modes:
+      - local_lab
+      - architecture_case
+
+coverage:
+  "1.1":
+    primary_module: "01"
+    secondary_modules:
+      - "10"
+    status: planned
+
+  "1.2":
+    primary_module: "01"
+    secondary_modules:
+      - "03"
+      - "04"
+      - "09"
+      - "10"
+    status: planned
+
+  "1.3":
+    primary_module: "01"
+    secondary_modules:
+      - "02"
+      - "06"
+      - "10"
+    status: planned
+
+  "1.4":
+    primary_module: "02"
+    secondary_modules:
+      - "10"
+    status: planned
+
+  "2.1":
+    primary_module: "03"
+    secondary_modules:
+      - "01"
+      - "04"
+      - "10"
+    status: planned
+
+  "2.2":
+    primary_module: "03"
+    secondary_modules:
+      - "08"
+      - "10"
+    status: planned
+
+  "2.3":
+    primary_module: "04"
+    secondary_modules:
+      - "09"
+      - "10"
+    status: planned
+
+  "3.1":
+    primary_module: "05"
+    secondary_modules:
+      - "09"
+      - "10"
+    status: planned
+
+  "3.2":
+    primary_module: "06"
+    secondary_modules:
+      - "07"
+      - "10"
+    status: planned
+
+  "3.3":
+    primary_module: "06"
+    secondary_modules:
+      - "09"
+      - "10"
+    status: planned
+
+  "3.4":
+    primary_module: "06"
+    secondary_modules:
+      - "01"
+      - "10"
+    status: planned
+
+  "4.1":
+    primary_module: "07"
+    secondary_modules:
+      - "06"
+      - "09"
+      - "10"
+    status: planned
+
+  "4.2":
+    primary_module: "08"
+    secondary_modules:
+      - "03"
+      - "10"
+    status: planned
+
+  "4.3":
+    primary_module: "07"
+    secondary_modules:
+      - "01"
+      - "10"
+    status: planned
+
+  "5.1":
+    primary_module: "09"
+    secondary_modules:
+      - "05"
+      - "06"
+      - "10"
+    status: planned
+
+  "5.2":
+    primary_module: "04"
+    secondary_modules:
+      - "09"
+      - "10"
+    status: planned
+
+  "5.3":
+    primary_module: "09"
+    secondary_modules:
+      - "06"
+      - "10"
+    status: planned
+
+  "5.4":
+    primary_module: "09"
+    secondary_modules:
+      - "03"
+      - "04"
+      - "10"
+    status: planned
+
+  "5.5":
+    primary_module: "09"
+    secondary_modules:
+      - "01"
+      - "04"
+      - "10"
+    status: planned
